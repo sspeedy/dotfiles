@@ -36,7 +36,7 @@
             "default": ""
         },
         "workspace-taskbar": {
-            "enable": true,
+            "enable": false,
             "icon-size": 18
         }
     },
